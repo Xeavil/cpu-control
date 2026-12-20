@@ -33,7 +33,7 @@
 
 ## 下载使用
 
-前往仓库的 **Releases** 页面下载打包好的可执行文件（如提供），或按下文自行从源码构建。
+前往 [Releases](https://github.com/Xeavil/cpu-control/releases/latest) 页面下载最新的 Windows 压缩包（`cpu-control-vX.Y.Z-win64.zip`），解压后即可使用；也可以按下文从源码构建。
 
 1. 将 `cpu_control_rs.exe`、`cpu_monitor.exe`、`app.ico`、`cpu_monitor.ico`、`setup_shortcut.ps1` 放在同一目录
 2. 以管理员身份运行 `setup_shortcut.ps1`，创建快捷方式并注册 CPU Monitor 开机自启（可选）
