@@ -27,11 +27,17 @@
 
 ## 界面预览
 
-<!-- 截图待补：将 GUI 与托盘截图放入 docs/ 后，取消下面两行注释即可展示 -->
-<!--
+### CPU Control 主界面
+
 ![CPU Control 主界面](docs/gui.png)
-![CPU Monitor 托盘温度/内存](docs/tray.png)
--->
+
+### CPU Monitor 托盘温度显示
+
+![CPU Monitor 托盘温度](docs/tray.png)
+
+| CPU Control | CPU Monitor |
+|:---:|:---:|
+| ![CPU Control 图标](docs/cpu-control-icon.png) | ![CPU Monitor 图标](docs/cpu-monitor-icon.png) |
 
 ## 系统要求
 
