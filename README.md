@@ -25,6 +25,14 @@
 - 右键菜单退出；双击图标清理工作集内存并刷新显示
 - 随附的 `setup_shortcut.ps1` 可创建桌面 / 开始菜单快捷方式，并注册登录时以最高权限自启的计划任务（CPU Monitor）
 
+## 界面预览
+
+<!-- 截图待补：将 GUI 与托盘截图放入 docs/ 后，取消下面两行注释即可展示 -->
+<!--
+![CPU Control 主界面](docs/gui.png)
+![CPU Monitor 托盘温度/内存](docs/tray.png)
+-->
+
 ## 系统要求
 
 - Windows 10 / 11 x64
@@ -34,6 +42,11 @@
 ## 下载使用
 
 前往 [Releases](https://github.com/Xeavil/cpu-control/releases/latest) 页面下载最新的 Windows 压缩包（`cpu-control-vX.Y.Z-win64.zip`），解压后即可使用；也可以按下文从源码构建。
+
+国内用户如 GitHub Releases 下载较慢，可使用 Gitee 镜像：
+
+- 仓库：<https://gitee.com/xeavil/cpu-control>
+- 安装包：<https://gitee.com/xeavil/cpu-control/raw/master/cpu-control-v0.1.0-win64.zip>
 
 1. 将 `cpu_control_rs.exe`、`cpu_monitor.exe`、`app.ico`、`cpu_monitor.ico`、`setup_shortcut.ps1` 放在同一目录
 2. 以管理员身份运行 `setup_shortcut.ps1`，创建快捷方式并注册 CPU Monitor 开机自启（可选）
